@@ -18,15 +18,15 @@ This account is maintained by the SANBI Quarto Working Group, with contributions
 
 **Quarto Working Group Members**
 
-<a href="https://github.com/lizevons"> <img src="https://github.com/lizevons.png" alt="lizevons" width="40" height="40" align="middle"/> </a> Lize von Staden <br><br>
+<a href="https://github.com/lizevons"> <img src="https://github.com/lizevons.png" alt="lizevons" width="35" height="35" align="middle"></a> Lize von Staden <br><br>
 
-<a href="https://github.com/SeithatiMonyeki"> <img src="https://github.com/SeithatiMonyeki.png" alt="SeithatiMonyeki" width="40" height="40" align="middle"/> </a> Maphale Monyeki
+<a href="https://github.com/SeithatiMonyeki"> <img src="https://github.com/SeithatiMonyeki.png" alt="SeithatiMonyeki" width="35" height="35" align="middle"></a> Maphale Monyeki
 
-<a href="https://github.com/jockongit"> <img src="https://github.com/jockongit.png" alt="jockongit" width="40" height="40" align="middle"/> </a> Jock Currie
+<a href="https://github.com/jockongit"> <img src="https://github.com/jockongit.png" alt="jockongit" width="35" height="35" align="middle"></a> Jock Currie
 
-<a href="https://github.com/Shae-Lynn"> <img src="https://github.com/Shae-Lynn.png" alt="Shae-Lynn" width="40" height="40" align="middle"/> </a> Shae-Lynn Hendricks
+<a href="https://github.com/Shae-Lynn"> <img src="https://github.com/Shae-Lynn.png" alt="Shae-Lynn" width="35" height="35" align="middle"></a> Shae-Lynn Hendricks
 
-<a href="https://github.com/TashBes"> <img src="https://github.com/TashBes.png" alt="TashBes" width="40" height="40" align="middle"/> </a> Natasha Besseling
+<a href="https://github.com/TashBes"> <img src="https://github.com/TashBes.png" alt="TashBes" width="35" height="35" align="middle"></a> Natasha Besseling
 
 ------------------------------------------------------------------------
 
